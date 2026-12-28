@@ -106,6 +106,15 @@
     .pub-body .venue .badge:hover { background: #d9e8fd; }
     .pub-body .abstract { font-size: 0.87rem; color: #444; margin-bottom: 4px; }
 
+    /* ── Citations ── */
+    .cites { white-space: nowrap; color: #777; }
+    .pub-num { color: #999; margin-right: 4px; font-style: normal; }
+    .pub:target { background: #fffbe6; }
+    #cite-pop { position: absolute; z-index: 10; width: 360px; max-width: calc(100vw - 32px); padding: 10px 12px; background: #fff; border: 1px solid #ddd; border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,0.12); font-size: 0.82rem; pointer-events: none; }
+    #cite-pop .title { font-weight: bold; margin-bottom: 3px; }
+    #cite-pop .venue { color: #555; margin-bottom: 4px; }
+    #cite-pop .abstract { color: #444; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
     /* ── Patents ── */
     .patent { margin-bottom: 5px; font-size: 0.88rem; }
 
@@ -154,10 +163,10 @@
 
 <!-- ── Bio (no heading, like fredshentu) ── -->
 <div id="bio">
-  <p>I am a final year robotics and AI PhD student in the <a href="https://robotics.me.utexas.edu/" target="_blank">Nuclear and Applied Robotics Group</a> at UT Austin, advised by <a href="https://www.me.utexas.edu/people/faculty-directory/pryor" target="_blank">Mitch Pryor</a>. 
-  My current research focuses on robotic skill and behavior composition for modular robots. The first two years of my PhD focused on game theory, trajectory generation, and nonlinear optimization.</p>
+  <p>I am a final year Robotics and AI PhD student in the <a href="https://robotics.me.utexas.edu/" target="_blank">Nuclear and Applied Robotics Group</a> at UT Austin, advised by <a href="https://www.me.utexas.edu/people/faculty-directory/pryor" target="_blank">Mitch Pryor</a>. 
+  My current research focuses on agentic robotics <span class="cites">[<a class="cite" href="#p-bt"></a>]</span> and robotic skill and behavior composition for modular robots <span class="cites">[<a class="cite" href="#p-recomp"></a>, <a class="cite" href="#p-deploy"></a>, <a class="cite" href="#p-noreboot"></a>]</span>. I've also worked on language and evaluation for Embodied AI <span class="cites">[<a class="cite" href="#p-acl"></a>, <a class="cite" href="#p-metrics"></a>]</span>. The first two years of my PhD focused on game theory <span class="cites">[<a class="cite" href="#p-games"></a>]</span>, trajectory generation, and nonlinear optimization.</p>
   <p>I co-founded <a href="https://geckomaterials.com" target="_blank">geCKo Materials</a> in 2021, a hardware manufacturing startup commercializing biomimetic industrial adhesives. We've recently raised ~$10M, built a team of 10+, and ship <a href="https://www.geckomaterials.com/specifications" target="_blank">gMDA</a> weekly. Our CEO and the team have been <a href="https://www.youtube.com/watch?v=1Tb_UOQqeG8" target="_blank">crushing it</a>!</p>
-  <p>During my PhD, I spent summers at Cruise on the Behaviors team working on <a href="https://arxiv.org/abs/2412.14415" target="_blank">DriveGPT</a> and on the Motion Planning &amp; Control Analysis team working on performance metrics, and at GM working on visuomotor diffusion policies for grasping and manipulation. Before my PhD, I spent time at HP Labs in Palo Alto, CA as a Roboticist and Research Engineer, working across mobile robotics, AI/ML, 3D printing, and edge compute.</p>
+  <p>During my PhD, I spent summers at Cruise on the Behaviors team working on <a href="https://arxiv.org/abs/2412.14415" target="_blank">DriveGPT</a> and on the Motion Planning &amp; Control Analysis team working on performance metrics, and at GM working on visuomotor diffusion policies for grasping and manipulation. Before my PhD, I spent time at HP Labs in Palo Alto, CA as a Roboticist and Research Engineer, working across mobile robotics, AI/ML, 3D printing <span class="cites">[<a class="cite" href="#p-decaking"></a>]</span>, and edge compute <span class="cites">[<a class="cite" href="#p-edge"></a>]</span>.</p>
   <!-- <p>People describe me as "an all-around great guy."</p> -->
 </div>
 
@@ -273,7 +282,7 @@
 <section id="publications">
   <h2>Publications</h2>
 
-  <div class="pub">
+  <div class="pub" id="p-bt">
     <div class="pub-img"><img src="img/bt-mcp-server-v2.png" alt="Contract-Grounded Behavior Tree Synthesis via Coding Agents"></div>
     <div class="pub-body">
       <div class="title">Contract-Grounded Behavior Tree Synthesis via Coding Agents</div>
@@ -283,7 +292,7 @@
     </div>
   </div>
 
-  <div class="pub">
+  <div class="pub" id="p-recomp">
     <div class="pub-img"><img src="img/recomp_robotics.png" alt="Recompositional Robotics" style="width:75%"></div>
     <div class="pub-body">
       <div class="title">Recompositional Robotics: Cross-Domain, Open-set, and Lifelong Modularity Beyond Morphology</div>
@@ -293,7 +302,7 @@
     </div>
   </div>
 
-  <div class="pub">
+  <div class="pub" id="p-deploy">
     <div class="pub-img"><img src="img/fig1_concept.png" alt="Deployment Is Not Destiny"></div>
     <div class="pub-body">
       <div class="title">Deployment Is Not Destiny: Robot Recomposition in the Field with Unseen Software, Hardware, and Compute Payloads</div>
@@ -303,7 +312,7 @@
     </div>
   </div>
 
-  <div class="pub">
+  <div class="pub" id="p-acl">
     <div class="pub-img"><img src="img/ACL_2026.png" alt="Limited Linguistic Diversity"></div>
     <div class="pub-body">
       <div class="title">Limited Linguistic Diversity in Embodied AI Datasets</div>
@@ -313,7 +322,7 @@
     </div>
   </div>
 
-  <div class="pub">
+  <div class="pub" id="p-noreboot">
     <div class="pub-img"><img src="img/ubiquitous_robots_conops.png" alt="No Reboot Required" style="width:75%"></div>
     <div class="pub-body">
       <div class="title">No Reboot Required: Real-Time Modular Robot Payload Integration</div>
@@ -323,7 +332,7 @@
     </div>
   </div>
 
-  <div class="pub">
+  <div class="pub" id="p-metrics">
     <div class="pub-img"><img src="img/temporal_semantic.jpg" alt="Temporal and Semantic Metrics"></div>
     <div class="pub-body">
       <div class="title">Temporal and Semantic Evaluation Metrics for Foundation Models in Post-Hoc Analysis of Robotic Subtasks</div>
@@ -345,7 +354,7 @@
   </div>
   -->
 
-  <div class="pub">
+  <div class="pub" id="p-games">
     <div class="pub-img"><img src="img/inverse_matrix_games.png" alt="Inverse Matrix Games" style="width:75%"></div>
     <div class="pub-body">
       <div class="title">Inverse Matrix Games with Unique Quantal Response Equilibrium</div>
@@ -355,7 +364,7 @@
     </div>
   </div>
 
-  <div class="pub">
+  <div class="pub" id="p-decaking">
     <div class="pub-img"><img src="img/development_of_robotic_3DP.png" alt="Automated Decaking"></div>
     <div class="pub-body">
       <div class="title">Development of a Robotic System for Automated Decaking of 3D-Printed Parts</div>
@@ -365,7 +374,7 @@
     </div>
   </div>
 
-  <div class="pub">
+  <div class="pub" id="p-edge">
     <div class="pub-img"><img src="img/edge_offload.png" alt="ML Inference Offload"></div>
     <div class="pub-body">
       <div class="title">Cost-effective Machine Learning Inference Offload for Edge Computing</div>
@@ -391,6 +400,38 @@
 </section>
 
 <footer style="text-align:right; font-size:0.78rem; color:#999; margin-top:24px; padding-bottom:16px;">Last updated: December 2026</footer>
+
+<script>
+  // Number publications in list order, fill in matching citation links,
+  // and show a summary card when hovering or focusing a citation.
+  const pop = document.body.appendChild(document.createElement('div'));
+  pop.id = 'cite-pop';
+  pop.hidden = true;
+
+  function showPop(link) {
+    const pub = document.querySelector(link.getAttribute('href'));
+    pop.replaceChildren(...['.title', '.authors', '.venue', '.abstract']
+      .map(sel => pub.querySelector(sel)).filter(Boolean)
+      .map(el => el.cloneNode(true)));
+    pop.querySelectorAll('.badge, .pub-num').forEach(el => el.remove());
+    pop.hidden = false;
+    const r = link.getBoundingClientRect();
+    const maxLeft = document.documentElement.clientWidth - pop.offsetWidth - 16;
+    pop.style.left = Math.max(16, Math.min(r.left, maxLeft)) + window.scrollX + 'px';
+    pop.style.top = r.bottom + window.scrollY + 6 + 'px';
+  }
+
+  document.querySelectorAll('.pub').forEach((pub, i) => {
+    pub.querySelector('.venue').insertAdjacentHTML('afterbegin', `<span class="pub-num">[${i + 1}]</span>`);
+    document.querySelectorAll(`a.cite[href="#${pub.id}"]`).forEach(a => a.textContent = i + 1);
+  });
+
+  document.querySelectorAll('a.cite').forEach(a => {
+    a.addEventListener('mouseenter', () => showPop(a));
+    a.addEventListener('focus', () => showPop(a));
+    ['mouseleave', 'blur', 'click'].forEach(t => a.addEventListener(t, () => pop.hidden = true));
+  });
+</script>
 
 </body>
 </html>
